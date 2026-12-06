@@ -5,7 +5,7 @@ Am I addicted to AI?
 
 ## Research Questions
 
-- Am I AI addicted? i.e. am I above the average student ratio of 15 prompts / day**?
+- Am I AI addicted? i.e. am I above the average student ratio of 15 prompts / day?
 - For which AI assistant do I obtain the greatest satisfaction level average?
 - For which category do I ask the most? Which is the best AI assistant (according to me) for that category?
 
