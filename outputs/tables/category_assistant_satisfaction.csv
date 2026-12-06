@@ -1,0 +1,27 @@
+Category,Assistant,count,mean
+Coding Explanation,ChatGPT,44,9.181818181818182
+Coding Explanation,Gemini,9,8.0
+Coding Explanation,Siri AI,14,7.714285714285714
+Coding Writing,ChatGPT,27,9.333333333333334
+Coding Writing,Gemini,2,5.0
+Coding Writing,Siri AI,4,8.25
+General Advice,ChatGPT,6,8.833333333333334
+General Advice,Gemini,9,7.666666666666667
+General Advice,Siri AI,2,8.5
+General Knowledge,ChatGPT,12,9.416666666666666
+General Knowledge,Gemini,4,9.75
+General Knowledge,Siri AI,9,8.777777777777779
+Other,ChatGPT,13,6.6923076923076925
+Other,Gemini,1,4.0
+Other,Siri AI,5,4.0
+Problem Solving,ChatGPT,18,8.833333333333334
+Problem Solving,Gemini,3,9.333333333333334
+Problem Solving,Siri AI,3,6.333333333333333
+Product Advice,ChatGPT,2,9.0
+Product Advice,Gemini,15,9.133333333333333
+Research,ChatGPT,5,9.4
+Research,Gemini,6,8.166666666666666
+Theory Explanation,ChatGPT,32,9.59375
+Theory Explanation,Gemini,3,8.666666666666666
+Theory Explanation,Siri AI,22,9.409090909090908
+Writing,ChatGPT,1,10.0
