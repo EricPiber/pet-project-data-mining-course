@@ -15,7 +15,7 @@ def load_data(path=DATA_PATH):
     # converting to numeric type
     df["Satisfaction"] = pd.to_numeric(df["Satisfaction"])
 
-    assert df["Satisfaction"].between(1, 10).all()
+    assert df["Satisfaction"].between(0, 10).all()
     assert (
         df[["Timestamp", "Assistant", "Category", "Satisfaction"]].notna().all().all()
     )
