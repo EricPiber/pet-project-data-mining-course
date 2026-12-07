@@ -43,6 +43,6 @@ python run_analysis.py
 - Generally, ChatGPT is the AI assistant that, according to myself, delivers the best answers.
 - I mostly ask about Coding Explanation and Theory Explanation, where, in both of them (and in most of the categories), ChatGPT is the one that provides the best answers.
 
-## Authors
+## Author
 
 Eric Pibernat I Reyes (u251628)
