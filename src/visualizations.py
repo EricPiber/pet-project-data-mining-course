@@ -94,12 +94,9 @@ def plot_category_analysis(category_counts, best_assistant):
 
     bars = ax.barh(counts.index, counts.values, color=colors)
 
-    # annotate the best assistant and its sample size
+    # annotate the best assistant and its sample size, plus the total sample size for that category
     for bar, assistant, mean, n in zip(bars, assistants, means, sample_sizes):
-        note = f"{assistant}: {mean:.2f} (n={n})"
-
-        if n < 5:
-            note += " - LOW n"
+        note = f"{assistant}: {mean:.2f} (n={n}{" - LOW" if n < 5 else ""}) (total={bar.get_width()})"
 
         ax.text(
             bar.get_width() + 1,

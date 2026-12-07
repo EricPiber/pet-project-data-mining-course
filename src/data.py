@@ -1,6 +1,6 @@
 import pandas as pd
 
-DATA_PATH = "data/raw/Pet_Project_Data.csv"
+DATA_PATH = "data/Pet_Project_Data.csv"
 
 
 def load_data(path=DATA_PATH):
