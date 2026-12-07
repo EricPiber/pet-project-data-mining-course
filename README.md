@@ -10,7 +10,7 @@ Am I addicted to AI?
 
 ## Dataset
 
-- Source: [Pet_Project_Data.csv](data/raw/Pet_Project_Data.csv)
+- Source: [Pet_Project_Data.csv](data/Pet_Project_Data.csv)
 - Number of observations: 271
 - Number of variables: 4
 - Relevant features: Assistant, Category, Satisfaction
