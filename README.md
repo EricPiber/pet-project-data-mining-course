@@ -39,7 +39,9 @@ python run_analysis.py
 
 ## Main Findings
 
-Brief summary of the most relevant results.
+- I am not addicted to AI (i.e. my average AI usage ratio stays below 15 prompts / day).
+- Generally, ChatGPT is the AI assistant that, according to myself, delivers the best answers.
+- I mostly ask about Coding Explanation and Theory Explanation, where, in both of them (and in most of the categories), ChatGPT is the one that provides the best answers.
 
 ## Authors
 
