@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import seaborn as sns
 
 OUTPUT_DIR = "outputs/figures"
 
@@ -116,4 +117,37 @@ def plot_category_analysis(category_counts, best_assistant):
 
     fig.tight_layout()
     fig.savefig(OUTPUT_DIR + "/figure_3_category_analysis.png", dpi=300)
+    plt.close(fig)
+
+
+def plot_boxplot_satisfaction(df):
+    """Create boxplot to analyze assistant satisfaction"""
+    fig, ax = plt.subplots(figsize=(8, 5))
+
+    order = (
+        df.groupby("Assistant")["Satisfaction"]
+        .mean()
+        .sort_values(ascending=False)
+        .index
+    )
+
+    palette = {"ChatGPT": "black", "Gemini": "blue", "Siri AI": "gray"}
+
+    sns.boxplot(
+        data=df,
+        y="Assistant",
+        x="Satisfaction",
+        hue="Assistant",
+        palette=palette,
+        order=order,
+        ax=ax,
+    )
+
+    ax.set_xlim(0, 11)
+    ax.set_xlabel("Satisfaction (1-10)")
+    ax.set_ylabel("Assistant")
+    ax.set_title("Satisfaction distribution by assistant")
+
+    fig.tight_layout()
+    fig.savefig(OUTPUT_DIR + "/figure_4_boxplot_satisfaction.png", dpi=300)
     plt.close(fig)

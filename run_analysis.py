@@ -4,6 +4,7 @@ from src.visualizations import (
     plot_daily_usage,
     plot_assistant_satisfaction,
     plot_category_analysis,
+    plot_boxplot_satisfaction,
 )
 
 
@@ -50,6 +51,7 @@ def main():
     plot_daily_usage(daily, daily_usage_stats)
     plot_assistant_satisfaction(assistant_stats)
     plot_category_analysis(category_counts, best_assistant)
+    plot_boxplot_satisfaction(df)
 
     print("\nAnalysis completed!\n")
 
