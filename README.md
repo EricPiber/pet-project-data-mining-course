@@ -1,4 +1,3 @@
-
 # Generative AI Usage Analysis
 
 Am I addicted to AI?
@@ -11,19 +10,14 @@ Am I addicted to AI?
 
 ## Dataset
 
-- Source:
+- Source: [Pet_Project_Data.csv](data/raw/Pet_Project_Data.csv)
 - Number of observations: 271
 - Number of variables: 4
 - Relevant features: Assistant, Category, Satisfaction
 
 ## Methodology
 
-Description of the data preprocessing, statistical methods,
-models and evaluation techniques used.
-
-## Repository Structure
-
-Brief explanation of the main directories and files.
+Every prompt sent between 26/10/26 and 03/12/26 to any AI assistant was captured and analyzed according to the specified fields. Then, by intuitively plotting the data collected, answers to the questions were obtained.
 
 ## Installation
 
@@ -39,8 +33,9 @@ pip install -r requirements.txt
 
 ## Reproducing the Results
 
-Instructions to execute the notebooks or scripts
-and regenerate the figures.
+```
+python run_analysis.py
+```
 
 ## Main Findings
 
